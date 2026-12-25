@@ -396,6 +396,36 @@ footer{color:var(--muted)}
 .lbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}.lb{list-style:none;padding:0;margin:0}.lb li{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:12px;margin:4px 0;background:rgba(30,77,59,.05)}.lb li.me{background:#fde9c8;outline:2px solid #f7c548}.lbm{width:28px;text-align:center;font-weight:800}.lbv{margin-left:auto;font-weight:700;color:#1e4d3b}.lbc{display:grid;grid-template-columns:70px 1fr auto;gap:10px;align-items:center;margin:8px 0}.lbc .bar{margin:0}#gcls{padding:10px;border-radius:12px;border:1px solid #d9d2bf;background:#fff;font:inherit}
 .subnav{max-width:1100px;margin:14px auto 0;padding:0 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}.subnav a{flex:none;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid #e3dcc8;color:#1e4d3b;font-weight:600;font-size:14px;text-decoration:none}.subnav a.on{background:#1e4d3b;color:#fff;border-color:#1e4d3b}
 @media(min-width:1000px){#nav a{padding:8px 9px;font-size:13.5px}}
+.lbfab{position:fixed;right:16px;bottom:18px;z-index:60;display:flex;align-items:center;gap:6px;padding:11px 16px 11px 12px;border:none;border-radius:999px;background:linear-gradient(135deg,#f7c548,#f2672e);color:#1b2a22;font:700 15px/1 "Fredoka","Be Vietnam Pro",sans-serif;box-shadow:0 10px 24px rgba(242,103,46,.4);cursor:pointer;animation:lbpulse 2.4s ease-in-out infinite}
+.lbfab .tro{font-size:22px;display:inline-block;animation:lbwig 2.4s ease-in-out infinite}
+@keyframes lbpulse{0%,100%{box-shadow:0 10px 24px rgba(242,103,46,.4)}50%{box-shadow:0 10px 30px rgba(247,197,72,.75),0 0 0 8px rgba(247,197,72,.18)}}
+@keyframes lbwig{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-14deg)}90%{transform:rotate(12deg)}95%{transform:rotate(-6deg)}}
+.lbpop{position:fixed;inset:0;z-index:90;background:rgba(15,32,24,.55);display:flex;align-items:center;justify-content:center;padding:14px;animation:lbfade .2s ease}
+@keyframes lbfade{from{opacity:0}to{opacity:1}}
+.lbbox{position:relative;overflow:hidden;width:min(520px,100%);max-height:92vh;overflow-y:auto;background:#fffaf0;border-radius:24px;padding:18px 18px 16px;box-shadow:0 30px 60px rgba(0,0,0,.3);animation:lbup .3s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes lbup{from{transform:translateY(30px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+.lbx{position:absolute;right:12px;top:10px;border:none;background:#efe7d3;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer;z-index:2}
+.lbtop{display:flex;align-items:center;gap:12px;position:relative;z-index:1}.lbtop h2{margin:2px 0}.lbk{font-size:12px;font-weight:700;color:#f2672e;text-transform:uppercase;letter-spacing:.05em}
+.lbtop svg{animation:lbbob 3s ease-in-out infinite;flex:none}@keyframes lbbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.confetti{position:absolute;inset:0 0 auto 0;height:140px;pointer-events:none}.confetti i{position:absolute;top:-12px;width:8px;height:12px;border-radius:2px;opacity:.85;animation:lbfall 3.2s linear infinite}
+@keyframes lbfall{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(150px) rotate(320deg);opacity:0}}
+.lbtabs{display:flex;gap:6px;margin:12px 0 6px;flex-wrap:wrap}.lbtabs button{border:1px solid #e3dcc8;background:#fff;border-radius:999px;padding:7px 11px;font:600 13px inherit;cursor:pointer;color:#1e4d3b}.lbtabs button.on{background:#1e4d3b;color:#fff;border-color:#1e4d3b}
+.podium{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:end;margin:10px 4px 6px}.pod{text-align:center}.pav{font-size:30px;animation:lbbob 3s ease-in-out infinite}.pod.gold .pav{font-size:38px}
+.pnm{font-weight:800;font-size:14px;line-height:1.2;margin-top:2px}.pcl{font-size:11px;color:#6b7a70;margin-bottom:4px}
+.pblk{border-radius:12px 12px 4px 4px;display:flex;align-items:flex-start;justify-content:center;padding-top:6px;color:#fff;font:700 22px "Fredoka",sans-serif}
+.pod.gold .pblk{background:linear-gradient(#f7c548,#e9a412)}.pod.silver .pblk{background:linear-gradient(#cfd6dc,#9aa6b0)}.pod.bronze .pblk{background:linear-gradient(#e7a873,#b8743d)}
+.lbfull{list-style:none;padding:0;margin:8px 0 0}.lbfull li{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:14px;margin:5px 0;background:#f4efe2}
+.lbfull li.win{background:linear-gradient(90deg,#fff1c4,#ffe7d6);border:1.5px solid #f7c548;box-shadow:0 3px 10px rgba(247,197,72,.25)}
+.lbfull li.r1{background:linear-gradient(90deg,#ffe58a,#ffd2b0);transform:scale(1.02)}
+.lbfull li.me{outline:2.5px solid #1e4d3b}.lbfull .rk{width:30px;text-align:center;font:700 17px "Fredoka",sans-serif;color:#1e4d3b}
+.lbfull .nm{display:flex;flex-direction:column;line-height:1.15}.lbfull .nm small{font-size:11px;color:#6b7a70}.lbfull .gift{margin-left:auto;font-size:18px;animation:lbwig 2.4s ease-in-out infinite}
+.lbfull .vl{margin-left:auto;font-weight:800;color:#1e4d3b;white-space:nowrap}.lbfull .gift+.vl{margin-left:8px}
+.lbhome{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;cursor:pointer;background:linear-gradient(120deg,#1e4d3b,#2f7d5b);color:#fff;border:none;text-align:left;width:100%}
+.lbhome h3{color:#fff;margin:0 0 4px}.lbhome .btn{background:#f7c548;color:#1b2a22;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.lbfab,.lbfab .tro,.lbtop svg,.pav,.confetti i,.lbfull .gift{animation:none}}
+.stations .strack{display:flex;align-items:center;margin-top:12px;overflow-x:auto;padding-bottom:4px}.st{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#1e4d3b}.st .sb{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;background:#f0ead9;border:2px solid #e3dcc8}.st.ok .sb{background:#ffe3ef;border-color:#f39ac0;animation:lbbob 3s ease-in-out infinite}.st.todo .sb{background:#e7f4ea;border-color:#9fd3ae}.st.lk{opacity:.55}.st small{font-size:11px;font-weight:700}.sline{flex:1 0 10px;min-width:10px;height:3px;background:#e3dcc8;border-radius:2px;margin:0 2px 14px}
+.uchip{margin-left:8px;border:none;border-radius:999px;padding:7px 12px;background:rgba(255,255,255,.14);color:#fff;font:600 13px inherit;cursor:pointer;white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis}.nkin{width:100%;padding:13px 14px;border-radius:14px;border:2px solid #e3dcc8;font:600 16px inherit;text-align:center}.nkin:focus{outline:none;border-color:#1e4d3b}
+.vi{display:block;font-size:12.5px;line-height:1.45;color:#8a7d5f;font-style:italic;font-weight:500;margin-top:3px}.rd-head .vi,.hero .vi,.garden .vi{color:rgba(255,255,255,.88)}
 </style>
 </head>
 <body>
@@ -1197,22 +1227,31 @@ const flatQs=ex=>{let n=0;return ex.parts.flatMap(p=>p.qs.map(q=>({...q,n:++n}))
 function viewExam(){
   clearInterval(timerId);
   if(!examState){const best=store.get("examBest",{});
-    app.innerHTML=`<div class="section-title" style="margin-top:4px"><h2>Practice tests</h2><span class="muted">Original tests in the national exam format (not copied from real exams)</span></div>
-    <div class="grid g2">${EXAMS.map((ex,i)=>`<div class="card"><span class="pill ${i===0?"green":"orange"}">${ex.level}</span> ${lvPill(i===0?"A2–B1":"B1–B2")}<h3 style="margin-top:8px">${ex.title}</h3>
+    app.innerHTML=`<div class="section-title" style="margin-top:4px"><h2>🧩 Practice by question type</h2><span class="muted">National exam (THPT) task types · pick one and practise<span class="vi">Luyện từng dạng bài trong đề thi tốt nghiệp THPT.</span></span></div>
+    <div class="folders">${DRILL_TYPES.map((t,k)=>{const sets=THPTSETS.filter(d=>d.drill===t.t);return `<button class="folder ${RCOL[k%RCOL.length]}" data-dt="${t.t}"><span class="fic">${t.ico}</span><b>${t.n}</b><small>${t.d}</small></button>`}).join("")}</div>
+    <div id="dtsets"></div>
+    <div class="section-title" style="margin-top:22px"><h2>📄 Full mock tests</h2><span class="muted">Original tests in the national exam format (not copied from real exams)<span class="vi">Đề thi thử đầy đủ, mô phỏng cấu trúc đề THPT.</span></span></div>
+    <div class="grid g2">${EXAMS.filter(ex=>!ex.drill).map((ex,i)=>`<div class="card"><span class="pill ${i===0?"green":"orange"}">${ex.level}</span> ${lvPill(i===0?"A2–B1":"B1–B2")}<h3 style="margin-top:8px">${ex.title}</h3>
       <p class="muted" style="margin:4px 0 12px">${flatQs(ex).length} questions · ${ex.minutes} minutes · with full explanations.${best[ex.id]!==undefined?` Best score: <b>${best[ex.id].toFixed(2)}</b>/10.`:""}</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-ex="${i}" data-timed="1">Start (timed)</button><button class="btn ghost" data-ex="${i}" data-timed="0">No timer</button></div></div>`).join("")}</div>
     <p class="note" style="margin-top:12px">Level 1: grade 10 term 1 language, 20 questions. Level 3: full 40 questions like the real exam. Try the starter test first, then the full mock test.</p>`;
-    app.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>startExam(+b.dataset.ex,b.dataset.timed==="1"));return;}
+    app.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>startExam(+b.dataset.ex,b.dataset.timed==="1"));
+    const showSets=t=>{drillOpen=t;const ty=DRILL_TYPES.find(x=>x.t===t);const sets=THPTSETS.filter(d=>d.drill===t);const box=document.getElementById("dtsets");
+      box.innerHTML=`<div class="card" style="margin-top:12px"><h3>${ty.ico} ${ty.n}</h3><div class="grid g2">${sets.map(d=>{const lk=d.u&&isLocked(d.u);const i=EXAMS.indexOf(d);const b=best[d.id];
+        return `<div class="card" style="margin:0;${lk?"opacity:.6":""}"><b>${esc(d.title)}</b><p class="muted" style="margin:4px 0 10px">${flatQs(d).length} questions${d.u?` · Unit ${d.u}`:""}${b!==undefined?` · Best: <b>${b.toFixed(1)}</b>/10`:""}${lk?` · 🔒 Opens on ${OPEN_TXT}`:""}</p><button class="btn sm" data-dx="${i}" data-lk="${lk?d.u:""}">Start</button></div>`}).join("")}</div></div>`;
+      box.querySelectorAll("[data-dx]").forEach(b=>b.onclick=()=>{if(b.dataset.lk){lockToast(+b.dataset.lk);return}startExam(+b.dataset.dx,false)});
+      box.scrollIntoView({behavior:"smooth",block:"nearest"})};
+    app.querySelectorAll("[data-dt]").forEach(b=>b.onclick=()=>showSets(b.dataset.dt));if(drillOpen)showSets(drillOpen);return;}
   renderExam();
 }
 function startExam(i,timed){const ex=EXAMS[i];examState={i,ans:{},timed,end:timed?Date.now()+ex.minutes*60000:null,submitted:false};renderExam();window.scrollTo(0,0)}
 function renderExam(){
   const st=examState,ex=EXAMS[st.i];let n=0;
-  const partsHtml=ex.parts.map(p=>`<div class="part"><div class="part-h">${p.h}</div><div class="instr">${p.instr}</div>${p.passage?`<div class="passage">${p.passage}</div>`:""}
+  const partsHtml=ex.parts.map(p=>`<div class="part"><div class="part-h">${p.h}</div><div class="instr">${p.instr}${viInstr(p.instr)}</div>${p.passage?`<div class="passage">${p.passage}</div>`:""}
    ${p.qs.map(q=>{n++;const qn=n,ua=st.ans[qn];
-     return `<div class="card q" id="q${qn}"><div class="stem"><span class="qnum">Question ${qn}.</span>${q.q?" "+esc(q.q):""}</div>
+     return `<div class="card q" id="q${qn}"><div class="stem"><span class="qnum">Question ${qn}.</span>${q.q?" "+rfmt(esc(q.q)).replace(/\n/g,"<br>"):""}</div>
      <div class="opts">${q.o.map((o,j)=>{let c="";if(st.submitted){if(j===q.a)c="right";else if(ua===j)c="wrong"}else if(ua===j)c="sel";
-       return `<button class="opt ${c}" data-q="${qn}" data-j="${j}" ${st.submitted?"disabled":""}><span class="k">${L[j]}</span><span>${esc(o)}</span></button>`}).join("")}</div>
+       return `<button class="opt ${c}" data-q="${qn}" data-j="${j}" ${st.submitted?"disabled":""}><span class="k">${L[j]}</span><span>${rfmt(esc(o))}</span></button>`}).join("")}</div>
      ${st.submitted?`<div class="explain"><b>${ua===q.a?"✓ Correct":"✗ "+(ua===undefined?"Not answered":"Wrong")} · Answer ${L[q.a]}</b><br>${esc(q.ex)}</div>`:""}</div>`}).join("")}</div>`).join("");
   app.innerHTML=`<div class="exam-head"><button class="back" style="margin:0" id="quit">← Exit</button><div class="progress"><i id="prog"></i></div>
      ${st.timed&&!st.submitted?`<span class="timer" id="timer">--:--</span>`:""}${!st.submitted?`<button class="btn sm" id="submit">Submit</button>`:""}</div>
@@ -1254,7 +1293,7 @@ const dstr=t=>{const d=new Date(t);return d.getFullYear()+"-"+String(d.getMonth(
 /* ===== Khóa Unit 6–10 đến khi bắt đầu thực nghiệm (để điểm Đề A là điểm đầu vào thật) ===== */
 const OPEN_DATE=new Date(2027,0,4);const OPEN_TXT="4 Jan 2027";
 const isLocked=n=>n>=6&&Date.now()<OPEN_DATE.getTime();
-const lockToast=n=>toast(`🔒 Unit ${n} opens on ${OPEN_TXT}. For now, let's review Units 1–5!`);
+const lockToast=n=>toast(`🔒 Unit ${n} opens on ${OPEN_TXT} (mở từ 4/1/2027). For now, let's review Units 1–5!`);
 const ALLW=()=>UNITS.filter(u=>!isLocked(u.n)).flatMap(u=>u.words.map(w=>({...w,unit:u.n,pic:PIC[w.w]||"📘"})));
 const unitWords=n=>UNITS[n-1].words.map(w=>({...w,unit:n,pic:PIC[w.w]||"📘"}));
 /* Từ mở rộng nâng cao B2–C1 (mức CEFR ước lượng theo Oxford 3000/5000) */
@@ -1269,7 +1308,7 @@ const dueWords=()=>{const m=getM(),t=dstr(Date.now());return ALLW().filter(w=>m[
 
 /* ---------- XP, daily goal, sound, toast, confetti ---------- */
 function todayXP(){const d=store.get("daily",{});return d[dstr(Date.now())]||0}
-function addXP(n){const x=store.get("xp",0)+n;store.set("xp",x);const d=store.get("daily",{});const k=dstr(Date.now());d[k]=(d[k]||0)+n;store.set("daily",d);markToday();toast(`+${n} XP`);checkBadges();stageCheck()}
+function addXP(n){const x=store.get("xp",0)+n;store.set("xp",x);try{syncSoon()}catch(e){}const d=store.get("daily",{});const k=dstr(Date.now());d[k]=(d[k]||0)+n;store.set("daily",d);markToday();toast(`+${n} XP`);checkBadges();stageCheck()}
 let audioCtx=null;
 function beep(ok){if(!store.get("sound",true))return;try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
   const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.connect(g);g.connect(audioCtx.destination);
@@ -1607,8 +1646,8 @@ let testState=null,testTimer=null;
 function viewTests(){clearInterval(testTimer);
   if(testState)return renderTest();
   const tb=store.get("testBest",{});const stu=store.get("student",{name:"",cls:""});
-  app.innerHTML=`<div class="section-title" style="margin-top:4px"><h2>📝 Tests</h2></div>
-   <div class="card" style="margin-bottom:14px"><h3>Your information</h3><div class="stu"><input id="sn" placeholder="Full name" value="${esc(stu.name)}"><input id="sc" placeholder="Class (10C17 or 10C5)" value="${esc(stu.cls)}"></div>
+  app.innerHTML=`${stationsHTML()}<div class="section-title" style="margin-top:4px"><h2>📝 Tests</h2></div>
+   <div class="card" style="margin-bottom:14px"><h3>Your information</h3><span class="vi">Nhập biệt danh và lớp. Làm bài xong, gửi mã kết quả cho cô qua Google Form.</span><div class="stu"><input id="sn" placeholder="Nickname" value="${esc(stu.name)}"><input id="sc" placeholder="Class (10C17 or 10C5)" value="${esc(stu.cls)}"></div>
    <p class="note" style="margin:8px 0 0">Your name and class appear in your result code. Send the code to your teacher on Google Form.</p></div>
    <div class="section-title"><h3 style="margin:0">📘 Unit tests</h3><span class="muted" style="font-size:13px">20 questions: 12 vocabulary · 4 phrases · 4 grammar</span></div>
    <div class="card note" style="margin-bottom:10px;font-size:14px">Choose <b>Take the test</b> (15 minutes, explanations after you submit, result code) or <b>Practice with explanations</b> (no timer, explanation after each question).</div>
@@ -1621,8 +1660,8 @@ function viewTests(){clearInterval(testTimer);
   app.querySelectorAll("[data-uprac]").forEach(b=>b.onclick=()=>{const n=+b.dataset.uprac;if(isLocked(n)){lockToast(n);return}const items=unitTestItems(n);app.innerHTML=`<h2>💡 Practise Unit ${n} – explanation after each question</h2><div id="uprun"></div>`;
     runDrill(document.getElementById("uprun"),items,{title:`Unit practice ${n}`,key:null,onBack:viewTests,onJudge:(it,ok)=>{if(!it.g)recordWord(it.w.w,ok);if(!ok)addMistake({cat:it.g?"Grammar":it.cat||"Vocabulary",src:`Unit practice ${n}`,q:it.prompt,opts:it.kind==="mcq"?it.opts:null,ans:it.ans,ua:"",ex:expText(it)})}});window.scrollTo(0,0)});
   app.querySelectorAll("[data-test]").forEach(b=>b.onclick=()=>{const name=document.getElementById("sn").value.trim(),cls=document.getElementById("sc").value.trim();
-    if(!name||!cls){toast("Please enter your full name and class first");document.getElementById(name?"sc":"sn").focus();return}
-    store.set("student",{name,cls});startTest(+b.dataset.test)})}
+    if(!name||!cls){toast("Please enter your nickname and class first");document.getElementById(name?"sc":"sn").focus();return}if(!okCls(cls)){toast("Class must be "+LB_CLASSES.join(" or "));document.getElementById("sc").focus();return}
+    store.set("student",{name,cls:normCls(cls)});mountUserChip();startTest(+b.dataset.test)})}
 function startTest(i){const t=TESTS[i];if(t.units.some(isLocked)){lockToast(t.units.find(isLocked));return}if(t.unit){testState={i,qs:unitTestItems(t.units[0],t.adv),ans:{},end:Date.now()+15*60000,done:false};renderTest();window.scrollTo(0,0);return}
   const words=shuffle(t.units.flatMap(unitWords));const pool=words;const ws=words.slice(0,20);
   const types=["mean","mean","mean","mean","mean","def","def","def","def","def","ctx","ctx","ctx","ctx","ctx","ctx","type","type","type","type"];
@@ -1653,7 +1692,7 @@ function submitTest(){clearInterval(testTimer);const st=testState;st.done=true;
   st.right=st.qs.filter((q,k)=>q.kind==="type"?norm2(st.ans[k]||"")===norm2(q.ans):st.ans[k]===q.ans).length;
   st.qs.forEach((q,k)=>{const ok=q.kind==="type"?norm2(st.ans[k]||"")===norm2(q.ans):st.ans[k]===q.ans;if(!q.g)recordWord(q.w.w,ok);if(!ok)addMistake({cat:q.g?"Grammar":q.cat==="Phrases"?"Phrases":"Tests",src:TESTS[st.i].t,q:q.prompt,opts:q.kind==="mcq"?q.opts:null,ans:q.ans,ua:String(st.ans[k]||""),ex:expText(q)})});
   const score=Math.round(st.right/st.qs.length*100)/10;st.score=score;const t=TESTS[st.i];
-  const tb=store.get("testBest",{});if(tb[t.id]===undefined||score>tb[t.id]){tb[t.id]=score;store.set("testBest",tb)}
+  const tb=store.get("testBest",{});const wasPassed=tb[t.id]>=PASS_MARK;if(tb[t.id]===undefined||score>tb[t.id]){tb[t.id]=score;store.set("testBest",tb)}if(t.unit&&score>=PASS_MARK&&!wasPassed){setTimeout(()=>{toast(`🌸 Station ${t.units[0]} passed! Your tree is blooming.`);try{confetti()}catch(e){}},400)}
   logAttempt("Review test",t.t,st.right,st.qs.length);addXP(st.right*5);if(score>=8)confetti();renderTest();window.scrollTo(0,0)}
 function hashStr(s){let h=5381;for(const c of s)h=((h<<5)+h+c.codePointAt(0))>>>0;return h.toString(36).toUpperCase().slice(-5)}
 function testResult(){const st=testState,t=TESTS[st.i],stu=store.get("student",{name:"",cls:""});
@@ -1845,7 +1884,20 @@ function myWeek(){const s=wkStart(Date.now());const daily=store.get("daily",{});
 function weekCode(){const stu=store.get("student",{name:"",cls:""});const w=myWeek();
   const base=`${stu.name} | ${stu.cls} | WEEK | ${w.key} | WXP: ${w.xp} | Days: ${w.days} | Prev: ${w.prev} | XP: ${store.get("xp",0)}`;return base+" | #"+hashStr(base+"leed")}
 const DEMO_LB=[["Anh Thư","10C17",420,6,380],["Quốc Bảo","10C5",395,5,300],["Gia Hân","10C17",360,7,340],["Minh Khang","10C5",340,4,350],["Ngọc Trâm","10C5",310,7,120],["Hoàng Long","10C17",280,5,260],["Bảo Ngọc","10C17",250,6,90],["Tuấn Kiệt","10C5",230,3,200]].map(r=>({name:r[0],cls:r[1],wxp:r[2],days:r[3],prev:r[4]}));
-async function loadLB(){if(!CLASS_CSV_URL)return{rows:DEMO_LB,demo:true};
+/* ===== AUTO-SAVE SCORES (Google Apps Script web app) ===== */
+let SYNC_URL="https://script.google.com/macros/s/AKfycbwUbzoIva_DlQLM-PmdBUSyMvq9b2n3ZFC3l9oZuOd8ngtPQskijbBZspcRiOmJOHJW/exec"; /* URL ứng dụng web Apps Script (Google Sheet lưu điểm) */
+let syncT=null;
+function syncNow(){if(!SYNC_URL)return;const st=store.get("student",{name:"",cls:""});if(!st.name||!LB_CLASSES.includes(String(st.cls).replace(/\s/g,"").toUpperCase()))return;
+  const w=myWeek(),xp=store.get("xp",0),cls=String(st.cls).replace(/\s/g,"").toUpperCase();
+  const base=[st.name,cls,w.key,w.xp,w.days,w.prev,xp].join("|");
+  const body=JSON.stringify({name:st.name,cls,week:w.key,wxp:w.xp,days:w.days,prev:w.prev,xp,sig:hashStr(base+"leed")});
+  try{fetch(SYNC_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body}).then(()=>store.set("lastSync",Date.now())).catch(()=>{})}catch(e){}}
+function syncSoon(){clearTimeout(syncT);syncT=setTimeout(syncNow,8000)}
+async function loadLB(){
+  if(SYNC_URL){try{const r=await fetch(SYNC_URL+"?week="+wkKey()+"&t="+Date.now(),{cache:"no-store"});const j=await r.json();if(!j.ok)throw 0;
+    const out=(j.rows||[]).map(x=>({name:String(x.name),cls:String(x.cls).toUpperCase(),wxp:+x.wxp||0,days:+x.days||0,prev:+x.prev||0}));store.set("lbCache",{out,t:new Date().toLocaleString("vi-VN")});return{rows:out}}
+    catch(e){const c=store.get("lbCache",null);if(c)return{rows:c.out,stale:c.t};return{rows:DEMO_LB,demo:true}}}
+  if(!CLASS_CSV_URL)return{rows:DEMO_LB,demo:true};
   try{const r=await fetch(CLASS_CSV_URL+(CLASS_CSV_URL.includes("?")?"&":"?")+"t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;
     const rows=parseCSV(await r.text());const h=rows[0].map(x=>x.trim().toLowerCase());const ix=k=>h.findIndex(x=>x.includes(k));
     const iN=ix("name"),iC=ix("class"),iX=ix("week"),iD=ix("day"),iP=ix("prev");
@@ -1854,7 +1906,7 @@ async function loadLB(){if(!CLASS_CSV_URL)return{rows:DEMO_LB,demo:true};
   catch(e){const c=store.get("lbCache",null);if(c)return{rows:c.out,stale:c.t};return{rows:DEMO_LB,demo:true}}}
 async function viewGarden(){
   app.innerHTML=`<section class="hero garden"><span class="pill" style="background:rgba(255,255,255,.25);color:#fff">Weekly challenge</span><h1 style="margin-top:10px">🏆 Leaderboard</h1>
-    <p>Every week (Monday to Sunday) the <b>top 5</b> learners win a prize. There are also two special awards: <b>🔥 Hardest worker</b> (most days of study) and <b>🌱 Most improved</b> (biggest jump from last week), so everyone has a chance.</p></section>
+    <p>Every week (Monday to Sunday) the <b>top 5</b> learners win a prize. There are also two special awards: <b>🔥 Hardest worker</b> (most days of study) and <b>🌱 Most improved</b> (biggest jump from last week), so everyone has a chance.<span class="vi">Mỗi tuần: Top 5 điểm cao nhất nhận quà, cùng giải Chăm nhất và Tiến bộ nhất.</span></p></section>
    <div id="gbody"><div class="card">Loading the leaderboard…</div></div>`;
   const res=await loadLB();if(location.hash!=="#garden")return;
   const stu=store.get("student",{name:"",cls:""});const me=myWeek();
@@ -1873,17 +1925,16 @@ async function viewGarden(){
    </div>
    <div class="card"><h3>🏫 Class race</h3><p class="muted" style="margin-top:0">Average points per student this week, so classes of different sizes are equal.</p>
     ${cls.map((x,i)=>`<div class="lbc"><b>${i===0&&x.avg>0?"🏆 ":""}${x.c}</b><div class="bar"><i style="width:${cls[0].avg?Math.round(x.avg/cls[0].avg*100):0}%"></i></div><span>${x.avg} pts/student · ${x.n} students</span></div>`).join("")}</div>
-   <div class="card"><h3>📤 Send your week</h3>
-     <p class="muted" style="margin-top:0">Send your code every Sunday evening so your teacher can update the leaderboard.</p>
-     <div class="stu"><input id="gname" placeholder="Full name" value="${esc(stu.name)}"><select id="gcls">${["",...LB_CLASSES].map(c=>`<option value="${c}" ${String(stu.cls).replace(/\s/g,"").toUpperCase()===c?"selected":""}>${c||"Your class"}</option>`).join("")}</select><button class="btn" id="gcode">Make my week code</button></div>
-     <div id="gout"></div></div>
-   <details class="card tguide"><summary><b>👩‍🏫 Hướng dẫn giáo viên: nối bảng xếp hạng thật</b></summary>
-     <ol><li>Học sinh dán mã tuần vào Google Form nộp mã (dùng chung form nộp kết quả).</li>
-     <li>Trong Google Sheets của form: Tiện ích → Apps Script → dán tệp <b>Bang_xep_hang_tuan.gs</b> → chạy <b>taoBangXepHang</b> một lần và cấp quyền. Tập lệnh tự tạo trang tính “Xếp hạng” (Name | Class | WeekXP | Days | Prev) và tự cập nhật mỗi 10 phút.</li>
-     <li>Tệp → Chia sẻ → Xuất bản lên web → chọn trang “Xếp hạng”, định dạng .csv → dán link vào <span class="formula">CLASS_CSV_URL</span>.</li></ol>
-     <p class="note">Mã có chữ ký kiểm tra (#…) nên học sinh không sửa điểm bằng tay được.</p></details>`;
-  document.getElementById("gcode").onclick=()=>{const name=document.getElementById("gname").value.trim(),c=document.getElementById("gcls").value;
-    if(!name||!c){toast("Please enter your full name and choose your class");return}store.set("student",{name,cls:c});const code=weekCode();cloudSave(code);
+   ${SYNC_URL?`<div class="card"><h3>✅ Your points are saved automatically</h3><p class="muted" style="margin:0">Just learn – your score goes to the leaderboard by itself.</p><span class="vi">Điểm tự lưu, em không cần gửi mã.</span></div>`:`<div class="card"><h3>📤 Send your week</h3>
+     <p class="muted" style="margin-top:0">Send your code every Sunday evening so your teacher can update the leaderboard.<span class="vi">Tối Chủ nhật, bấm tạo mã tuần rồi dán vào Google Form của cô.</span></p>
+     <div class="stu"><input id="gname" placeholder="Nickname" value="${esc(stu.name)}"><select id="gcls">${["",...LB_CLASSES].map(c=>`<option value="${c}" ${String(stu.cls).replace(/\s/g,"").toUpperCase()===c?"selected":""}>${c||"Your class"}</option>`).join("")}</select><button class="btn" id="gcode">Make my week code</button></div>
+     <div id="gout"></div></div>`}
+   <details class="card tguide"><summary><b>👩‍🏫 Hướng dẫn giáo viên: bật tự lưu điểm</b></summary>
+     <ol><li>Tạo Google Sheet mới → Tiện ích → Apps Script → dán tệp <b>EngGrove_Tu_luu_diem.gs</b> → Lưu.</li>
+     <li>Triển khai → Tùy chọn triển khai mới → Ứng dụng web; Thực thi: <b>Tôi</b>; Quyền truy cập: <b>Bất kỳ ai</b> → sao chép URL.</li>
+     <li>Dán URL vào <span class="formula">let SYNC_URL=""</span> trong index.html rồi tải lên GitHub. Từ đó điểm tự lưu vào trang tính “Scores”.</li></ol></details>`;
+  const gcBtn=document.getElementById("gcode");if(gcBtn)gcBtn.onclick=()=>{const name=document.getElementById("gname").value.trim(),c=document.getElementById("gcls").value;
+    if(!name||!c){toast("Please enter your nickname and choose your class");return}store.set("student",{name,cls:c});mountUserChip();const code=weekCode();cloudSave(code);
     document.getElementById("gout").innerHTML=`<div class="codebox"><div class="note">Copy the code and paste it into your teacher's Google Form:</div><input id="gc" readonly value="${esc(code)}"><button class="btn sm" id="gcp">📋 Copy</button></div>`;
     document.getElementById("gcp").onclick=()=>{document.getElementById("gc").select();try{navigator.clipboard.writeText(code).then(()=>toast("Code copied"),()=>toast("Press and hold, then choose Copy"))}catch(e){toast("Press and hold, then choose Copy")}}}}
 
@@ -1925,8 +1976,8 @@ async function authInit(){
   })}
 function applyProfile(p){}
 function askProfile(done){const s=store.get("student",{name:"",cls:""});if(AUTH.admin||(s.name&&s.cls)){done();return}
-  gate(`<p>Hi! Enter your full name and class so your teacher knows your results.</p><div class="stu" style="flex-direction:column"><input id="pfN" placeholder="Full name" value="${esc(s.name)}"><input id="pfC" placeholder="Class (10C17 or 10C5)" value="${esc(s.cls)}"></div><button class="btn" id="pfOk" style="margin-top:10px">Enter the grove 🌱</button>`);
-  document.getElementById("pfOk").onclick=()=>{const n=document.getElementById("pfN").value.trim(),c=document.getElementById("pfC").value.trim();if(!n||!c){toast("Please enter your full name and class");return}store.set("student",{name:n,cls:c});done()}}
+  gate(`<p>Hi! Enter your full name and class so your teacher knows your results.</p><div class="stu" style="flex-direction:column"><input id="pfN" placeholder="Nickname" value="${esc(s.name)}"><input id="pfC" placeholder="Class (10C17 or 10C5)" value="${esc(s.cls)}"></div><button class="btn" id="pfOk" style="margin-top:10px">Enter the grove 🌱</button>`);
+  document.getElementById("pfOk").onclick=()=>{const n=document.getElementById("pfN").value.trim(),c=document.getElementById("pfC").value.trim();if(!n||!c){toast("Please enter your nickname and class");return}if(!okCls(c)){toast("Class must be "+LB_CLASSES.join(" or "));return}store.set("student",{name:n,cls:normCls(c)});mountUserChip();done()}}
 function showAdminNav(){const nav=document.getElementById("nav");
   if(!document.querySelector('#nav [data-v="me"]'))nav.insertAdjacentHTML("beforeend",`<a href="#me" data-v="me">👤 ${AUTH.admin?"Teacher":"Account"}</a>`);
   if(AUTH.admin&&!document.querySelector('#nav [data-v="admin"]'))nav.insertAdjacentHTML("beforeend",`<a href="#admin" data-v="admin">🛡️ Admin</a>`)}
@@ -2074,7 +2125,7 @@ function viewHome(){
     <div class="inner">
       <span class="kicker">🌳 EngGrove · English 10 Global Success</span>
       <h1>${g}${nm?", "+esc(nm):""}! Grow your English, <span class="hl">one leaf a day${SWASH}</span></h1>
-      <p class="by">with ${TEACHER_SHORT} · ${SCHOOL}</p>
+      <p class="by">with ${TEACHER_SHORT} · ${SCHOOL}</p><p class="vi" style="color:rgba(255,255,255,.85);margin:-4px 0 8px">Mỗi ngày một chiếc lá – học tiếng Anh từng chút một.</p>
       <div class="quote"><b>Today:</b><span>${dailySlogan()}</span></div>
       <div class="ctas"><button class="btn cta" data-go="${dueWords().length?"review":"vocab"}">${dueWords().length?`▶ Review ${dueWords().length} words`:"▶ Start learning"}</button><button class="btn ghost light" data-go="library">📚 Reading library</button><button class="btn ghost light" data-go="listening">🎧 Listening</button></div>
     </div>
@@ -2087,6 +2138,8 @@ function viewHome(){
     <div class="stat"><b>${masteredCount()}🍃</b><span>words you know</span></div>
     <div class="stat"><b>${store.get("harvests",0)}🧺</b><span>harvests</span></div>
   </div>
+  ${stationsHTML()}
+  <button class="card lbhome rv" onclick="openLB()">${TROPHY_SVG}<div><h3>🏆 This week's Top 10</h3><div style="opacity:.9">Top 5 win a prize 🎁 · plus 🔥 Hardest worker and 🌱 Most improved awards</div><span class="btn sm">See the leaderboard →</span></div></button>
   <div class="section-title"><h2>Explore EngGrove</h2></div>
   <div class="folders">
     ${[["vocab","f-yellow","📇","Vocabulary","10 units · UK & US voices"],["library","f-blue","📚","Reading library",READ.length+" stories & articles"],["listening","f-orange","🎧","Listening",LIS.length+" talks & stories"],["videos","f-purple","🎬","Videos","English videos by unit"],["grammar","f-green","✍️","Grammar","Key points + practice"],["tests","f-red","📝","Tests","With explanations"],["phrases","f-teal","💬","Phrases","Phrasal verbs & idioms"],["mistakes","f-pink","📕","My mistakes","Redo until fixed"]].map(([go,c,ic,t,s])=>`<button class="folder ${c}" data-go="${go}"><span class="fic">${ic}</span><b>${t}</b><small>${s}</small></button>`).join("")}
@@ -2135,7 +2188,7 @@ function runQuiz(root,qs,onDone){let right=0,done=0;
 function viewLibrary(){
   if(readOpen!==null)return viewReading(readOpen);
   const list=READ.filter(r=>readLv==="all"||(readLv==="adapted"?r.adapted:r.lv===readLv));
-  app.innerHTML=`<div class="rd-head f-blue" style="background:linear-gradient(120deg,#1e4d3b,#2f7d5b)"><span class="big">📚</span><h2 style="color:#fff;margin:0">Reading library</h2><p style="margin:6px 0 0;max-width:560px;opacity:.92">Stories and articles for every unit, from A2+ to B2+, with a few C1 challenges. 📰 = adapted from a trusted English source. Tap a <span class="kw" style="color:#1b2a22">highlighted word</span> to see its meaning and hear it in 🇬🇧 or 🇺🇸 English.</p></div>
+  app.innerHTML=`<div class="rd-head f-blue" style="background:linear-gradient(120deg,#1e4d3b,#2f7d5b)"><span class="big">📚</span><h2 style="color:#fff;margin:0">Reading library</h2><p style="margin:6px 0 0;max-width:560px;opacity:.92">Stories and articles for every unit, from A2+ to B2+, with a few C1 challenges. 📰 = adapted from a trusted English source.<span class="vi">Bài đọc theo từng unit. Bấm vào từ tô vàng để xem nghĩa và nghe phát âm.</span> Tap a <span class="kw" style="color:#1b2a22">highlighted word</span> to see its meaning and hear it in 🇬🇧 or 🇺🇸 English.</p></div>
    <div class="chips" style="margin-bottom:14px">${["all",...LVORD.filter(l=>READ.some(r=>r.lv===l)),"adapted"].map(k=>`<button class="chip ${readLv===k?"active":""}" data-rlv="${k}">${k==="all"?"All levels":k==="adapted"?"📰 Adapted texts":k}</button>`).join("")}</div>
    <div class="folders">${list.map(r=>{const lk=isLocked(r.u);const done=store.get("readDone",{})[r.id];return `<button class="folder ${RCOL[(r.u-1)%RCOL.length]}" data-rd="${r.id}" style="${lk?"opacity:.55":""}"><span class="fic">${r.ic}</span><b>${esc(r.t)}</b><small>Unit ${r.u} · ${r.lv}${r.adapted?" · 📰":""}${done!==undefined?` · ✓ ${done}/${r.qs.length}`:""}${lk?" · 🔒":""}</small></button>`}).join("")}</div>`;
   app.querySelectorAll("[data-rlv]").forEach(b=>b.onclick=()=>{readLv=b.dataset.rlv;viewLibrary()});
@@ -2158,7 +2211,7 @@ function viewReading(id){const r=READ.find(x=>x.id===id);
 let lisOpen=null,lisRun=0;
 function viewListening(){
   if(lisOpen!==null)return viewLisItem(lisOpen);
-  app.innerHTML=`<div class="rd-head" style="background:linear-gradient(120deg,#f2672e,#f7a541)"><span class="big">🎧</span><h2 style="color:#fff;margin:0">Listening</h2><p style="margin:6px 0 0;max-width:560px;opacity:.95">Conversations and short stories for every unit. Listen first, then read the script. New words are highlighted. <br><span style="font-size:13px;opacity:.9">🎧 Tip: voices sound most natural in Microsoft Edge or Google Chrome.</span></p></div>
+  app.innerHTML=`<div class="rd-head" style="background:linear-gradient(120deg,#f2672e,#f7a541)"><span class="big">🎧</span><h2 style="color:#fff;margin:0">Listening</h2><p style="margin:6px 0 0;max-width:560px;opacity:.95">Conversations and short stories for every unit. Listen first, then read the script. New words are highlighted.<span class="vi">Nghe trước rồi mới xem lời thoại. Bấm 🐢 Slow để nghe chậm, bấm 🔈 để nghe lại từng câu.</span> <br><span style="font-size:13px;opacity:.9">🎧 Tip: voices sound most natural in Microsoft Edge or Google Chrome.</span></p></div>
    <div class="folders">${LIS.map(l=>{const lk=isLocked(l.u);const done=store.get("lisDone",{})[l.id];return `<button class="folder ${RCOL[(l.u+3)%RCOL.length]}" data-ls="${l.id}" style="${lk?"opacity:.55":""}"><span class="fic">${l.ic}</span><b>${esc(l.t)}</b><small>Unit ${l.u} · ${l.kind}${done!==undefined?` · ✓ ${done}/${l.qs.length}`:""}${lk?" · 🔒":""}</small></button>`}).join("")}</div>`;
   app.querySelectorAll("[data-ls]").forEach(b=>b.onclick=()=>{const l=LIS.find(x=>x.id===b.dataset.ls);if(isLocked(l.u)){lockToast(l.u);return}lisOpen=l.id;viewListening();window.scrollTo(0,0)});
 }
@@ -2192,7 +2245,7 @@ function viewLisItem(id){const l=LIS.find(x=>x.id===id);let show=false;
 let vidU=0;
 function viewVideos(){
   const list=VIDS.filter(v=>!vidU||v.u===vidU);
-  app.innerHTML=`<div class="rd-head" style="background:linear-gradient(120deg,#6a4fb3,#9b7fd4)"><span class="big">🎬</span><h2 style="color:#fff;margin:0">Videos</h2><p style="margin:6px 0 0;max-width:560px;opacity:.95">Short English videos from trusted channels, chosen for each unit topic. Turn on English subtitles (CC) on YouTube if you need help.</p></div>
+  app.innerHTML=`<div class="rd-head" style="background:linear-gradient(120deg,#6a4fb3,#9b7fd4)"><span class="big">🎬</span><h2 style="color:#fff;margin:0">Videos</h2><p style="margin:6px 0 0;max-width:560px;opacity:.95">Short English videos from trusted channels, chosen for each unit topic. Turn on English subtitles (CC) on YouTube if you need help.<span class="vi">Video ngắn theo chủ đề từng unit. Bật phụ đề tiếng Anh (CC) nếu cần.</span></p></div>
    <div class="chips" style="margin-bottom:14px"><button class="chip ${!vidU?"active":""}" data-vu="0">All units</button>${UNITS.map(u=>`<button class="chip ${vidU===u.n?"active":""}" data-vu="${u.n}">Unit ${u.n}</button>`).join("")}</div>
    <div class="vgrid">${list.map(v=>{const lk=isLocked(v.u);return `<div class="card vcard"><div class="vthumb" data-vid="${v.id}" style="background-image:url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg);${lk?"filter:grayscale(1);opacity:.6":""}" data-vlock="${lk?v.u:""}"></div><div class="vb"><span class="pill">Unit ${v.u} · ${esc(UNITS[v.u-1].t)}</span><h3 style="margin:8px 0 4px">${esc(v.t)}</h3><div class="muted" style="font-size:13px">${esc(v.ch)}</div><a class="note" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Open on YouTube ↗</a></div></div>`}).join("")||`<div class="card">No videos for this unit yet.</div>`}</div>
    <p class="note" style="margin-top:12px">Videos are embedded from YouTube and belong to their channels.</p>`;
@@ -2200,12 +2253,94 @@ function viewVideos(){
   app.querySelectorAll("[data-vid]").forEach(t=>t.onclick=()=>{if(t.dataset.vlock){lockToast(+t.dataset.vlock);return}t.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${t.dataset.vid}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=en" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="YouTube video"></iframe>`;addXP(3)});
 }
 
+function viInstr(t){t=String(t||"");let v="";
+  if(/best fits each of the numbered blanks/i.test(t))v="Đọc văn bản và chọn đáp án đúng nhất cho mỗi chỗ trống.";
+  else if(/correct arrangement/i.test(t))v="Chọn thứ tự sắp xếp đúng để tạo thành đoạn hội thoại / lá thư / đoạn văn hợp lý.";
+  else if(/best answer to each of the following questions|best answer/i.test(t))v="Đọc bài và chọn câu trả lời đúng nhất cho mỗi câu hỏi.";
+  else if(/closest in meaning|OPPOSITE/i.test(t))v="Chọn từ/cụm từ gần nghĩa hoặc trái nghĩa.";
+  return v?`<span class="vi">${v}</span>`:""}
+/* ===== THPT PRACTICE BY QUESTION TYPE ===== */
+const DRILL_TYPES=[
+ {t:"t1",ico:"📢",n:"Advertisements & announcements",d:"Gap-fill · 10 questions"},
+ {t:"t2",ico:"📄",n:"Leaflets",d:"Gap-fill · 10 questions"},
+ {t:"t3",ico:"🔀",n:"Arranging sentences",d:"Dialogues, letters, paragraphs · 8 questions"},
+ {t:"t4",ico:"🧩",n:"Completing a text",d:"Phrases & clauses · 9 questions"},
+ {t:"t5",ico:"📖",n:"Reading (8 questions)",d:"3 passages · B2–B2+"},
+ {t:"t6",ico:"📚",n:"Reading (10 questions)",d:"3 passages · C1 challenge"}];
+const THPTSETS=[{"id": "d1", "drill": "t1", "title": "Advertisements & announcements (gap-fill)", "level": "THPT practice", "minutes": 12, "parts": [{"h": "Questions 1–6", "instr": "Read the following advertisement and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks.", "passage": "<span class=\"ttl\">VOLUNTEER WEEKEND AT GREEN HOPE SHELTER</span>Join us this Saturday for a (1) ______ weekend of helping animals in need!\nOur shelter is home to more than 80 dogs and cats (2) ______ are waiting for a loving family.\n• No experience? No problem! Our staff will show you how (3) ______ care of the animals.\n• Bring comfortable clothes – you may get (4) ______ dirty!\n• Every volunteer will receive a free T-shirt and a certificate of (5) ______.\nSpaces are limited, so please sign up (6) ______ 5 p.m. on Thursday.", "qs": [{"o": ["heart-warming", "warm-hearting", "heart-warmed", "warming-heart"], "a": 0, "ex": "Tính từ ghép N + V-ing: heart-warming (ấm lòng) đứng trước danh từ “weekend”."}, {"o": ["which", "who", "whose", "where"], "a": 0, "ex": "Đại từ quan hệ thay cho vật/con vật (dogs and cats) làm chủ ngữ → which."}, {"o": ["to look", "to take", "taking", "looking"], "a": 1, "ex": "show sb how + to V; take care of = chăm sóc → to take. (look after, không có “look care of”)."}, {"o": ["a few", "much", "a bit", "many"], "a": 2, "ex": "a bit + tính từ = hơi: get a bit dirty (hơi bẩn). a few/many + danh từ đếm được."}, {"o": ["participate", "participant", "participating", "participation"], "a": 3, "ex": "Sau giới từ “of” cần danh từ: a certificate of participation (giấy chứng nhận tham gia)."}, {"o": ["before", "during", "since", "until"], "a": 0, "ex": "sign up before 5 p.m. = đăng ký trước 5 giờ chiều. “until” dùng cho hành động kéo dài."}]}, {"h": "Questions 7–10", "instr": "Read the following announcement and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks.", "passage": "<span class=\"ttl\">SCHOOL ANNOUNCEMENT – MUSIC CLUB AUDITIONS</span>Do you love singing or playing an instrument? The Music Club is (7) ______ for new members!\nAuditions will (8) ______ place in the school hall on Friday afternoon.\nPlease prepare a song of your own (9) ______ and bring your instrument if you have one.\nStudents (10) ______ pass the audition will perform at the end-of-term concert.", "qs": [{"o": ["watching", "looking", "seeing", "finding"], "a": 1, "ex": "look for = tìm kiếm: The club is looking for new members."}, {"o": ["make", "have", "take", "hold"], "a": 2, "ex": "Collocation: take place = diễn ra."}, {"o": ["choosing", "chosen", "choose", "choice"], "a": 3, "ex": "Cụm cố định: of your own choice = do bạn tự chọn (cần danh từ)."}, {"o": ["whom", "who", "which", "whose"], "a": 1, "ex": "Đại từ quan hệ chỉ người, làm chủ ngữ của “pass” → who."}]}]}, {"id": "d2", "drill": "t2", "title": "Leaflets (gap-fill)", "level": "THPT practice", "minutes": 12, "parts": [{"h": "Questions 1–6", "instr": "Read the following leaflet and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks.", "passage": "<span class=\"ttl\">HOW TO SHARE HOUSEWORK FAIRLY</span>Sharing chores is a great way to build a happy home. Here are some tips:\n• Make a weekly chart so that everyone knows (1) ______ tasks.\n• Give younger children (2) ______ jobs, such as feeding the pet or setting the table.\n• Take turns doing the jobs nobody likes, (3) ______ cleaning the bathroom.\n• Say thank you. A little praise can make a big (4) ______.\n• Don't (5) ______ until the weekend – a few minutes every day keeps the house tidy.\n• Most importantly, (6) ______ an example: children copy what adults do.", "qs": [{"o": ["their", "theirs", "them", "they"], "a": 0, "ex": "Tính từ sở hữu đứng trước danh từ: their tasks."}, {"o": ["simply", "simplify", "simple", "simplicity"], "a": 2, "ex": "Tính từ bổ nghĩa cho danh từ “jobs” → simple jobs."}, {"o": ["such as", "like as", "as such", "for example of"], "a": 0, "ex": "such as = chẳng hạn như (dùng để nêu ví dụ). “like as”, “for example of” sai cấu trúc."}, {"o": ["differently", "different", "differ", "difference"], "a": 3, "ex": "Collocation: make a (big) difference = tạo ra khác biệt lớn (cần danh từ)."}, {"o": ["put it on", "put it off", "put it out", "put it up"], "a": 1, "ex": "put off = trì hoãn: Don't put it off until the weekend."}, {"o": ["make", "give", "set", "show"], "a": 2, "ex": "Collocation: set an example = làm gương."}]}, {"h": "Questions 7–10", "instr": "Read the following leaflet and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks.", "passage": "<span class=\"ttl\">GOING PLASTIC-FREE AT SCHOOL</span>• Bring a (7) ______ water bottle instead of buying plastic ones.\n• Pack your lunch in a box instead of (8) ______ it in plastic bags.\n• Sort your rubbish so that it can be (9) ______ properly.\n• Join the Green Team and help us make our school a (10) ______ and healthier place.", "qs": [{"o": ["disposable", "removable", "reusable", "renewable"], "a": 2, "ex": "reusable = có thể tái sử dụng (trái với disposable = dùng một lần)."}, {"o": ["wrapped", "to wrap", "to be wrapped", "wrapping"], "a": 3, "ex": "Sau giới từ “instead of” dùng V-ing → wrapping."}, {"o": ["recycled", "recyclable", "recycling", "recycle"], "a": 0, "ex": "Bị động với động từ khuyết thiếu: can be + V3 → can be recycled."}, {"o": ["greenest", "greener", "most green", "greenly"], "a": 1, "ex": "Song song với “healthier” (so sánh hơn) → greener."}]}]}, {"id": "d3", "drill": "t3", "title": "Arranging dialogues, letters & paragraphs", "level": "THPT practice", "minutes": 12, "parts": [{"h": "Question 1", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful exchange.", "passage": "a. Mum: Really? That's so kind of you. Thank you, dear.\nb. Nam: Mum, you look tired. Let me do the washing-up tonight.\nc. Nam: No problem. You can sit down and relax.", "qs": [{"o": ["a – c – b", "c – b – a", "b – c – a", "b – a – c"], "a": 3, "ex": "Nam đề nghị giúp (b) → Mẹ cảm ơn (a) → Nam đáp lại lời cảm ơn (c)."}]}, {"h": "Question 2", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful exchange.", "passage": "a. Lan: Not really. I'm too nervous to sing in front of people.\nb. Tom: Are you going to take part in the school talent show?\nc. Tom: Don't worry. I'll practise with you every day if you want.", "qs": [{"o": ["a – c – b", "c – a – b", "b – a – c", "a – b – c"], "a": 2, "ex": "Tom hỏi (b) → Lan trả lời ngại hát (a) → Tom động viên (c)."}]}, {"h": "Question 3", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful exchange.", "passage": "a. Ben: We're visiting the elderly at Hope Care Home on Sunday.\nb. Vy: Maybe. What are you planning to do?\nc. Ben: Hi Vy, would you like to join our volunteer club this weekend?\nd. Ben: We read books to them, play games and help clean their rooms.\ne. Vy: That sounds meaningful. What do you usually do there?", "qs": [{"o": ["c – b – a – e – d", "b – c – e – a – d", "a – e – c – b – d", "e – a – b – c – d"], "a": 0, "ex": "Lời mời (c) → hỏi kế hoạch (b) → nêu kế hoạch (a) → hỏi việc cụ thể (e) → trả lời (d)."}]}, {"h": "Question 4", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful exchange.", "passage": "a. Minh: I'll add a slide about screen time and how to use phones wisely.\nb. Minh: Good morning, Ms Hoa. I've finished my presentation about inventions that changed our lives.\nc. Minh: The smartphone, because it combines a phone, a camera and a computer.\nd. Ms Hoa: Interesting choice. But what about its disadvantages?\ne. Ms Hoa: Well done! Which invention do you think is the most important?", "qs": [{"o": ["e – b – c – a – d", "d – c – b – e – a", "b – e – c – d – a", "c – e – b – a – d"], "a": 2, "ex": "Chào và báo xong bài (b) → cô hỏi phát minh quan trọng nhất (e) → trả lời (c) → hỏi mặt trái (d) → bổ sung slide (a)."}]}, {"h": "Question 5", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful letter.", "passage": "<i>Dear Tom,</i>\na. Since then, I have stopped using plastic bags and started carrying a cloth bag everywhere.\nb. Thank you for your last email about the clean-up day in your town.\nc. Last week, my class watched a documentary about plastic waste in the ocean.\nd. Why don't you try it too? Let me know how it goes!\ne. It really shocked me, especially the images of sea turtles trapped in plastic.\n<i>Best wishes,\nLinh</i>", "qs": [{"o": ["c – b – a – e – d", "b – c – e – a – d", "e – c – b – d – a", "a – e – c – b – d"], "a": 1, "ex": "Mở thư cảm ơn (b) → kể sự việc (c) → cảm xúc (e) → thay đổi từ đó (a) → rủ bạn cùng làm (d)."}]}, {"h": "Question 6", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful letter.", "passage": "<i>Dear Mrs Smith,</i>\na. I am particularly interested in helping children with their homework.\nb. I am writing to apply for the volunteer position at Sunshine Community Centre, which I saw on your website.\nc. I would be grateful if you could tell me more about the working hours.\nd. Last summer, I spent two months teaching English to younger students in my neighbourhood, so I have some experience.\ne. Thank you for considering my application, and I look forward to hearing from you.\n<i>Yours sincerely,\nTran Minh Anh</i>", "qs": [{"o": ["d – b – a – e – c", "c – d – b – a – e", "a – b – d – c – e", "b – a – d – c – e"], "a": 3, "ex": "Mục đích viết thư (b) → điều quan tâm (a) → kinh nghiệm (d) → hỏi thêm thông tin (c) → lời kết (e)."}]}, {"h": "Question 7", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph.", "passage": "a. As a result, many teenagers now discover new songs through short videos rather than on the radio.\nb. Music streaming apps have changed the way young people listen to music.\nc. However, some artists complain that they earn very little money from streaming.\nd. Instead of buying CDs, they can now listen to millions of songs for a small monthly fee.\ne. In addition, these apps recommend music based on what users have listened to before.", "qs": [{"o": ["d – b – a – e – c", "e – a – b – d – c", "a – e – d – b – c", "b – d – e – a – c"], "a": 3, "ex": "Câu chủ đề (b) → lợi ích 1 (d) → lợi ích 2 “In addition” (e) → kết quả “As a result” (a) → mặt trái “However” (c)."}]}, {"h": "Question 8", "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph.", "passage": "a. They move around the house on their own and use sensors to avoid furniture.\nb. For this reason, many families still clean by hand once a week.\nc. Today, robot vacuum cleaners are found in millions of homes around the world.\nd. Nevertheless, they still cannot clean stairs or corners as well as a person can.\ne. Some models can even be controlled with a smartphone while the owners are at work.", "qs": [{"o": ["a – c – e – b – d", "c – a – e – d – b", "e – a – c – d – b", "d – c – a – e – b"], "a": 1, "ex": "Giới thiệu (c) → cách hoạt động (a) → tính năng nâng cao “even” (e) → hạn chế “Nevertheless” (d) → hệ quả “For this reason” (b)."}]}]}, {"id": "d4", "drill": "t4", "title": "Completing a text with phrases & clauses", "level": "THPT practice", "minutes": 12, "parts": [{"h": "Questions 1–5", "instr": "Read the following passage and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks.", "passage": "<span class=\"ttl\">GREENER CITIES</span>Many cities around the world are trying to become greener. In some European cities, for example, (1) ______. These cities have built hundreds of kilometres of bike lanes, (2) ______. Another popular idea is the rooftop garden. (3) ______, these gardens help to cool buildings in summer and provide homes for birds and insects. Some schools have also started growing vegetables on their roofs, (4) ______. Experts believe that (5) ______, our cities will become cleaner and healthier places to live.", "qs": [{"o": ["more people now cycle to work than drive", "people who cycle to work than drive", "cycling to work more than driving people", "that more people cycle to work than drive"], "a": 0, "ex": "Cần một mệnh đề đầy đủ (S + V) sau “for example,”: more people now cycle to work than drive."}, {"o": ["that makes cycling safer and more convenient", "it makes cycling safer and more convenient", "which makes cycling safer and more convenient", "what has made cycling safer and more convenient"], "a": 2, "ex": "Mệnh đề quan hệ không xác định sau dấu phẩy dùng which (thay cho cả mệnh đề trước). Không dùng that sau dấu phẩy."}, {"o": ["Planting with grass and flowers", "To plant grass and flowers", "They are planted with grass and flowers", "Planted with grass and flowers"], "a": 3, "ex": "Rút gọn bị động (Because they are planted with…) → Planted with grass and flowers. D tạo thành hai mệnh đề nối bằng dấu phẩy (sai)."}, {"o": ["which students learn how food is grown", "where students learn how food is grown", "that students learn how food is grown", "in that students learn how food is grown"], "a": 1, "ex": "Chỉ nơi chốn (on their roofs) → where students learn… (= on which)."}, {"o": ["if more people take small steps like these", "unless more people take small steps like these", "if more people took small steps like these", "if more people will take small steps like these"], "a": 0, "ex": "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V. Unless sai nghĩa; không dùng will trong mệnh đề if."}]}, {"h": "Questions 6–9", "instr": "Read the following passage and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks.", "passage": "<span class=\"ttl\">THE STORY OF THE LIGHT BULB</span>Many people believe that Thomas Edison invented the light bulb. In fact, (6) ______. What Edison and his team did was to make a bulb (7) ______. They tested thousands of materials before (8) ______. Edison is often quoted as saying that he had not failed, but had simply found many ways that did not work. (9) ______, his story teaches us that success often comes from patience and hard work.", "qs": [{"o": ["other inventors who had made electric lights before him", "other inventors had made electric lights before him", "had other inventors made electric lights before him", "electric lights made by other inventors before him"], "a": 1, "ex": "Sau “In fact,” cần mệnh đề đầy đủ: other inventors had made electric lights before him (quá khứ hoàn thành – trước Edison)."}, {"o": ["was cheap, safe and lasted for many hours", "which being cheap, safe and lasting for many hours", "that was cheap, safe and lasted for many hours", "that it was cheap, safe and lasted many hours"], "a": 2, "ex": "Mệnh đề quan hệ bổ nghĩa cho “a bulb”: that was cheap, safe and lasted… (D thừa “it”)."}, {"o": ["found one that worked well", "to find one that worked well", "they found it one that worked well", "they found one that worked well"], "a": 3, "ex": "before + mệnh đề (S + V): before they found one that worked well. Sau giới từ “before” không dùng to V."}, {"o": ["Whether the quote is or not exactly his", "Although whether the quote is exactly his", "Whether or not the quote is exactly his", "Even the quote is exactly his"], "a": 2, "ex": "Whether or not + mệnh đề = dù có hay không: Whether or not the quote is exactly his, …"}]}]}, {"id": "dr1c", "drill": "t5", "from": "r1c", "title": "Reading – Small Jobs, Big Lessons", "level": "THPT practice", "minutes": 15, "parts": []}, {"id": "dr2c", "drill": "t5", "from": "r2c", "title": "Reading – The Plastic We Cannot Throw Away", "level": "THPT practice", "minutes": 15, "parts": []}, {"id": "dr5c", "drill": "t5", "from": "r5c", "title": "Reading – A Walk, a Dog and a Brilliant Idea", "level": "THPT practice", "minutes": 15, "parts": []}, {"id": "dr6c", "drill": "t6", "from": "r6c", "title": "Reading – Mind the Gap: Women in Science", "level": "THPT practice", "minutes": 20, "parts": []}, {"id": "dr8c", "drill": "t6", "from": "r8c", "title": "Reading – Why Rereading Is Not Enough", "level": "THPT practice", "minutes": 20, "parts": []}, {"id": "dr10c", "drill": "t6", "from": "r10c", "title": "Reading – Caves, Karst and Careful Tourism", "level": "THPT practice", "minutes": 20, "parts": []}];
+THPTSETS.forEach(d=>{if(d.from){const r=READ.find(x=>x.id===d.from);if(r){d.u=r.u;d.parts=[{h:`Questions 1–${r.qs.length}`,instr:"Read the following passage and mark the letter A, B, C or D to indicate the best answer to each of the following questions.",
+  passage:`<span class="ttl">${esc(r.t)}</span>`+r.text.map((p,k)=>`<span class="rpn">${k+1}</span>${rfmt(esc(p))}`).join("\n\n")+(r.src?`\n\n<span class="note">Adapted from: ${r.src.map(x=>esc(x.n)).join("; ")}</span>`:""),
+  qs:r.qs.map(q=>({q:q.q,o:q.o,a:q.a,ex:q.ex}))}]}}
+  EXAMS.push(d)});
+let drillOpen=null;
+
+/* ===== LEADERBOARD POPUP (floating trophy button on every page) ===== */
+const TROPHY_SVG=`<svg viewBox="0 0 120 120" width="92" height="92" aria-hidden="true"><defs><linearGradient id="tg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffe17a"/><stop offset="1" stop-color="#f2a516"/></linearGradient></defs>
+<path d="M30 22h60v18c0 20-13 34-30 34S30 60 30 40z" fill="url(#tg)" stroke="#c97c00" stroke-width="3"/>
+<path d="M30 30H16c0 16 8 24 18 26M90 30h14c0 16-8 24-18 26" fill="none" stroke="#c97c00" stroke-width="5" stroke-linecap="round"/>
+<rect x="52" y="73" width="16" height="14" fill="#f2a516" stroke="#c97c00" stroke-width="3"/><rect x="38" y="86" width="44" height="12" rx="3" fill="#1e4d3b"/><rect x="32" y="97" width="56" height="10" rx="3" fill="#163a2c"/>
+<path d="M60 34l4 9 10 1-7.5 6.5 2.3 9.8L60 55l-8.8 5.3 2.3-9.8L46 44l10-1z" fill="#fff8d6"/></svg>`;
+let lbTab="pts";
+function lbSorted(rows,tab){if(tab==="days")return [...rows].sort((a,b)=>b.days-a.days||b.wxp-a.wxp);
+  if(tab==="up")return rows.map(x=>({...x,gain:x.wxp-x.prev})).filter(x=>x.prev>0&&x.gain>0).sort((a,b)=>b.gain-a.gain);
+  return [...rows].sort((a,b)=>b.wxp-a.wxp)}
+function lbVal(x,tab){return tab==="days"?x.days+"/7 days":tab==="up"?"+"+x.gain+" pts":x.wxp+" pts"}
+function podium(top){const o=[top[1],top[0],top[2]],h=[78,104,62],m=["🥈","🥇","🥉"],c=["silver","gold","bronze"];
+  return `<div class="podium">${o.map((x,i)=>x?`<div class="pod ${c[i]}"><div class="pav">${m[i]}</div><div class="pnm">${esc(x.name)}</div><div class="pcl">${esc(x.cls)}</div><div class="pblk" style="height:${h[i]}px"><b>${[2,1,3][i]}</b></div></div>`:`<div class="pod"></div>`).join("")}</div>`}
+async function openLB(){
+  const res=await loadLB();const stu=store.get("student",{name:"",cls:""});
+  const isMe=x=>stu.name&&x.name.trim().toLowerCase()===stu.name.trim().toLowerCase();
+  document.querySelectorAll(".lbpop").forEach(x=>x.remove());
+  const d=document.createElement("div");d.className="lbpop";
+  const draw=()=>{const list=lbSorted(res.rows,lbTab).slice(0,10);const prize=lbTab==="pts"?5:3;
+    d.innerHTML=`<div class="lbbox" role="dialog" aria-label="Leaderboard"><button class="lbx" aria-label="Close">✕</button>
+      <div class="confetti">${Array.from({length:18},(_,i)=>`<i style="left:${(i*37)%100}%;animation-delay:${(i%6)*.35}s;background:${["#f7c548","#f2672e","#3aa76d","#4a8fe7","#e05a8a"][i%5]}"></i>`).join("")}</div>
+      <div class="lbtop">${TROPHY_SVG}<div><div class="lbk">This week · ${esc(wkKey().slice(1))}</div><h2>🏆 Leaderboard</h2><div class="muted" style="font-size:13px">${lbTab==="pts"?"Top 5 win a prize 🎁":"Top 3 win a special award 🎖️"}</div><span class="vi">${lbTab==="pts"?"5 bạn điểm cao nhất tuần nhận quà.":lbTab==="days"?"Học nhiều ngày nhất trong tuần.":"Tăng điểm nhiều nhất so với tuần trước."}</span></div></div>
+      <div class="lbtabs">${[["pts","⭐ Top points"],["days","🔥 Hardest worker"],["up","🌱 Most improved"]].map(([k,l])=>`<button data-lt="${k}" class="${lbTab===k?"on":""}">${l}</button>`).join("")}</div>
+      ${list.length>=3?podium(list):""}
+      <ol class="lbfull">${list.length?list.map((x,i)=>`<li class="${i<prize?"win":""} ${i<3?"r"+(i+1):""} ${isMe(x)?"me":""}"><span class="rk">${i<3?["🥇","🥈","🥉"][i]:i+1}</span><span class="nm"><b>${esc(x.name)}</b><small>${esc(x.cls)}</small></span>${i<prize?`<span class="gift">🎁</span>`:""}<span class="vl">${lbVal(x,lbTab)}</span></li>`).join(""):`<li class="muted">No one yet this week – be the first!</li>`}</ol>
+      ${res.demo?`<p class="note" style="text-align:center">Sample data · real scores appear when your teacher links the leaderboard.</p>`:""}
+      <div style="text-align:center;margin-top:10px"><a class="btn sm" href="#garden" id="lbmore">Send my week & see class race →</a></div></div>`;
+    d.querySelector(".lbx").onclick=()=>d.remove();d.querySelector("#lbmore").onclick=()=>d.remove();
+    d.querySelectorAll("[data-lt]").forEach(b=>b.onclick=()=>{lbTab=b.dataset.lt;draw()})};
+  draw();d.onclick=e=>{if(e.target===d)d.remove()};document.body.appendChild(d)}
+function mountLBFab(){if(document.getElementById("lbfab"))return;const b=document.createElement("button");b.id="lbfab";b.className="lbfab";b.innerHTML=`<span class="tro">🏆</span><span class="lbl">Top 10</span>`;b.setAttribute("aria-label","Open the weekly leaderboard");b.onclick=openLB;document.body.appendChild(b)}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".lbpop").forEach(x=>x.remove())});
+
+/* ===== GROWTH STATIONS: one per unit, pass the unit test with 6/10 (never blocks learning) ===== */
+const PASS_MARK=6;
+function stationsHTML(){const tb=store.get("testBest",{});const passed=[...Array(10)].map((_,k)=>tb["u"+(k+1)]>=PASS_MARK);const n=passed.filter(Boolean).length;
+  return `<div class="card stations"><div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px"><h3 style="margin:0">🌸 Growth stations</h3><span class="muted" style="font-size:13px">${n}/10 passed · score 6/10 or more in a unit test to make your tree bloom<span class="vi">Đạt từ 6/10 bài kiểm tra unit để cây nở hoa 🌸. Chưa đạt vẫn học tiếp bình thường.</span></span></div>
+   <div class="strack">${passed.map((p,k)=>{const u=k+1,lk=isLocked(u),sc=tb["u"+u];return `<a href="#tests" class="st ${p?"ok":lk?"lk":"todo"}" title="Unit ${u}${sc!==undefined?" · best "+sc+"/10":""}"><span class="sb">${p?"🌸":lk?"🔒":"🌱"}</span><small>U${u}</small></a>`}).join('<i class="sline"></i>')}</div>
+   <p class="note" style="margin:8px 0 0">Not passed yet? No problem – keep learning and try the unit test again any time.</p></div>`}
+/* ===== SIGN-IN: free nickname + class at the end (e.g. Bin_10C17) ===== */
+const normCls=c=>String(c||"").replace(/\s/g,"").toUpperCase();
+const okCls=c=>LB_CLASSES.includes(normCls(c));
+function parseNick(t){const m=String(t||"").trim().match(/^(.{2,24}?)\s*[_\-\s]\s*(10\s*C\s*\d{1,2})$/i);if(!m)return null;const cls=normCls(m[2]);return okCls(cls)?{name:m[1].trim(),cls}:null}
+function userTag(){const s=store.get("student",{name:"",cls:""});return s.name&&okCls(s.cls)?`${s.name}_${normCls(s.cls)}`:""}
+function showSignIn(force){if(document.querySelector(".signin"))return;const cur=userTag();
+  const d=document.createElement("div");d.className="lbpop signin";
+  d.innerHTML=`<div class="lbbox" style="max-width:420px;text-align:center"><div style="font-size:46px">🌳</div><h2 style="margin:4px 0">Welcome to EngGrove!</h2>
+   <p class="muted" style="margin:4px 0 14px">Choose any nickname, then add your class at the end.<span class="vi">Đặt biệt danh tùy thích, thêm lớp ở cuối, ví dụ: Bin_10C17.</span></p>
+   <input id="nkIn" class="nkin" placeholder="e.g. Bin_10C17 or Minh Anh_10C5" value="${esc(cur)}" autocomplete="off" maxlength="40">
+   <div id="nkErr" class="note" style="color:#c0392b;min-height:20px;margin-top:6px"></div>
+   <button class="btn" id="nkGo" style="width:100%">Start learning 🌱</button>
+   <p class="note" style="margin-top:10px">Classes: ${LB_CLASSES.join(" · ")}</p>${cur&&!force?"":""}</div>`;
+  document.body.appendChild(d);const inp=d.querySelector("#nkIn");setTimeout(()=>inp.focus(),50);
+  const go=()=>{const p=parseNick(inp.value);if(!p){d.querySelector("#nkErr").textContent=`Please add your class at the end, like _${LB_CLASSES[0]} or _${LB_CLASSES[1]}. (Hãy thêm lớp ở cuối tên.)`;inp.focus();return}
+    store.set("student",{name:p.name,cls:p.cls});d.remove();mountUserChip();try{syncNow()}catch(e){}toast(`Hi ${p.name}! 👋`);route()};
+  d.querySelector("#nkGo").onclick=go;inp.onkeydown=e=>{if(e.key==="Enter")go()};
+  if(cur&&force){d.onclick=e=>{if(e.target===d)d.remove()}}}
+function mountUserChip(){const hb=document.querySelector(".hbar");if(!hb)return;let c=document.getElementById("uchip");const t=userTag();
+  if(!c){c=document.createElement("button");c.id="uchip";c.className="uchip";c.onclick=()=>showSignIn(true);hb.appendChild(c)}c.textContent=t?"👤 "+t:"👤 Sign in"}
+function ensureSignIn(){mountUserChip();if(!userTag())showSignIn(false)}
 const VIEWS={library:viewLibrary,listening:viewListening,videos:viewVideos,home:viewHome,vocab:viewVocab,grammar:viewGrammar,topics:viewTopics,exam:viewExam,progress:viewProgress,review:viewReview,tests:viewTests,phrases:viewPhrases,mistakes:viewMistakes,garden:viewGarden,me:viewMe,admin:viewAdmin};
 function route(){setTimeout(()=>{if(document.getElementById('tick'))startTicker()},50);const v=(location.hash||"#home").slice(1);const key=VIEWS[v]?v:"home";
   if(key!=="exam")clearInterval(timerId);if(key!=="tests")clearInterval(testTimer);
-  const grp=SUBNAV_OF[key];document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.v===(grp||key)));
+  mountLBFab();if(!window.__sg){window.__sg=1;setTimeout(ensureSignIn,300)}const grp=SUBNAV_OF[key];document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.v===(grp||key)));
   const sn=document.getElementById("subnav");if(sn)sn.innerHTML=grp?`<div class="subnav">${SUBNAV[grp].map(([v,l])=>`<a href="#${v}" class="${v===key?"on":""}">${l}</a>`).join("")}</div>`:"";
   VIEWS[key]()}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&typeof syncNow==="function")syncNow()});
 const SUBNAV={vocab:[["vocab","📇 Units"],["review","🔁 Review today"],["phrases","💬 Phrases & idioms"]],listening:[["listening","🎧 Listening"],["videos","🎬 Videos"]],tests:[["tests","📝 Unit tests"],["exam","🎯 Exam practice"],["topics","📋 Exam format"],["mistakes","📕 My mistakes"]]};
 const SUBNAV_OF={};Object.entries(SUBNAV).forEach(([g,a])=>a.forEach(([v])=>SUBNAV_OF[v]=g));
 document.addEventListener("click",e=>{
