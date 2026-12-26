@@ -2306,10 +2306,6 @@ function viewLisItem(id){const l=LIS.find(x=>x.id===id);let show=false;
   app.innerHTML=`<button class="back" id="lback">← Listening</button>
    <div class="card" style="padding:0;overflow:hidden">${lisScene(l)}<div style="padding:16px 18px"><span class="pill">Unit ${l.u} · ${esc(UNITS[l.u-1].t)} · ${l.kind}</span><h2 style="margin:8px 0 4px">${l.ic} ${esc(l.t)}</h2><p class="muted" style="margin:0">${esc(l.intro||"")}</p>
    <div class="player"><button class="btn orange" id="lplay">▶ Play</button><button class="btn ghost sm" id="lstop">⏹ Stop</button><button class="btn ghost sm" id="lrate">🐢 Slow</button><button class="btn ghost sm" id="lshow">📄 Show script</button></div></div></div>
-   <details class="card" style="padding:10px 14px"><summary class="note">🎙️ Giọng đọc chưa tự nhiên? Tải giọng chất lượng cao (miễn phí)</summary><div class="note" style="margin-top:6px;line-height:1.6">
-   <b>iPhone/iPad:</b> Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Anh → tải <b>Ava (Cao cấp)</b>, <b>Zoe (Cao cấp)</b>, <b>Evan / Nathan (Nâng cao)</b>; giọng Úc: <b>Karen, Lee</b>; giọng Anh: <b>Serena, Daniel</b>.<br>
-   <b>Android:</b> Cài đặt → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → chọn <b>Google</b> → tải giọng tiếng Anh (Mỹ, Úc).<br>
-   <b>Máy tính:</b> mở web bằng <b>Microsoft Edge</b> để có giọng “Natural” (Aria, Jenny, Guy…).<br>Tải xong, mở lại trang – web tự chọn giọng hay nhất có trên máy.</div></details>
    ${TTS_OK?"":`<div class="card demo-note">🔇 Trình duyệt này chưa hỗ trợ đọc tiếng Anh. Hãy mở web bằng <b>Chrome</b> hoặc <b>Safari</b> (không mở trong Zalo/Facebook) để nghe.</div>`}
    <div class="card" id="lscript">${lines()}</div>${quizBlock()}`;
   const scr=document.getElementById("lscript");
@@ -2438,7 +2434,7 @@ let __helpShown=0;function ttsHelp(){if(Date.now()-__helpShown<20000)return;__he
   document.querySelectorAll(".lbpop.tts").forEach(x=>x.remove());const d=document.createElement("div");d.className="lbpop tts";
   d.innerHTML=`<div class="lbbox" style="max-width:420px"><div style="font-size:40px;text-align:center">🔇</div><h3 style="margin:4px 0 8px;text-align:center">Chưa nghe được tiếng?</h3><div style="line-height:1.6">
    ${inapp?"<p>• Em đang mở trong <b>Zalo/Facebook</b>. Bấm nút <b>⋯</b> → <b>Mở bằng trình duyệt</b> (Safari/Chrome).</p>":""}
-   ${ios?"<p>• <b>iPhone:</b> gạt <b>nút im lặng</b> bên hông máy lên (không thấy vạch cam), rồi tăng âm lượng. Giọng đọc của web <b>tắt theo chuông</b>, mở âm lượng nhạc thôi chưa đủ.</p><p>• Vào <b>Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Anh</b>, tải 1 giọng (VD: Ava, Samantha).</p>":"<p>• <b>Android:</b> Cài đặt → tìm “<b>Chuyển văn bản thành giọng nói</b>” → chọn <b>Google</b> → tải giọng tiếng Anh. Nếu chưa có, cài app “Speech Services by Google” từ CH Play.</p><p>• Tăng âm lượng <b>nhạc/phương tiện</b>.</p>"}
+   ${ios?"<p>• <b>iPhone:</b> gạt <b>nút im lặng</b> bên hông máy lên (không thấy vạch cam), rồi tăng âm lượng. Giọng đọc của web <b>tắt theo chuông</b>, mở âm lượng nhạc thôi chưa đủ.</p>":"<p>• Tăng âm lượng <b>nhạc/phương tiện</b> của máy.</p>"}
    <p>• Thử bằng tai nghe, hoặc mở web trên máy tính.</p></div><button class="btn" style="width:100%;margin-top:8px" id="ttsOk">Đã hiểu</button></div>`;
   document.body.appendChild(d);d.onclick=e=>{if(e.target===d||e.target.id==="ttsOk")d.remove()}}
 function ttsWarn(){toast("🔇 Trình duyệt này chưa hỗ trợ đọc. Hãy mở web bằng Chrome hoặc Safari (không mở trong Zalo/Facebook).")}
